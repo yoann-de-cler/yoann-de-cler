@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Bonjour, je suis Yoann
 
-<!--
-**yoann-de-cler/yoann-de-cler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst en formation | SQL • Python • Power BI | Projets et analyses de données
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 À propos
+
+Je suis actuellement en formation de Data Analyst chez OpenClassrooms.  
+Je me spécialise dans l’extraction, l’analyse et la visualisation de données afin de transformer des données brutes en insights exploitables pour la prise de décision.
+
+---
+
+## 🛠️ Compétences
+
+- SQL (modélisation, requêtes analytiques)
+- Python (Pandas, NumPy, Matplotlib)
+- Power BI (dashboards, KPI, data visualisation)
+- Excel
+- Analyse exploratoire de données (EDA)
+- Machine Learning (bases)
+
+---
+
+## 📊 Projets
+
+- 🏠 Analyse de ventes immobilières (SQL)
+- 📊 Dashboard KPI pour le pilotage d’activité (Power BI)
+- 🌍 Étude de marché avec ACP et clustering
+- 🤖 Modèle de prédiction de classification
+
+---
+
+## 🎯 Objectif
+
+Transformer des données complexes en informations claires et utiles pour aider à la prise de décision métier.
+
+---
+
+
+💡 Toujours en apprentissage, avec une forte appétence pour la data, la résolution de problèmes et la visualisation.
